@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* You can keep or add custom global styles below if needed */
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+/* Optional: link styles */
+a {
+  @apply text-indigo-600 hover:text-indigo-800 font-medium;
+}
+
+/* Optional: button styles */
+button {
+  @apply px-4 py-2 bg-indigo-600 text-white font-semibold rounded-lg shadow hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2;
+}
